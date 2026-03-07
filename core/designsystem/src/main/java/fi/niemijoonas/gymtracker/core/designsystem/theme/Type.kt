@@ -1,4 +1,4 @@
-package fi.niemijoonas.gymtracker.ui.theme
+package fi.niemijoonas.gymtracker.core.designsystem.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
