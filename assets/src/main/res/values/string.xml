@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="assets_create_new_exercise">Create new exercise</string>
+    <string name="assets_name">Name</string>
+    <string name="assets_create">Create</string>
+    <string name="assets_today_workout">Today’s workout</string>
+    <string name="assets_today_empty">No exercises for today yet. Add one to get started.</string>
+    <string name="assets_add_exercise">Add exercise</string>
+    <string name="assets_add_for_today">Add exercise for today</string>
+    <string name="assets_choose_exercise">Choose an existing exercise</string>
+    <string name="assets_create_and_add">Create and add for today</string>
+    <string name="assets_load_error">Could not load exercises. Please try again.</string>
+    <string name="assets_save_error">Could not add the exercise. Please try again.</string>
+    <string name="assets_duplicate_exercise">An exercise with this name already exists. Choose it from the list above.</string>
+    <string name="assets_retry">Retry</string>
+    <string name="assets_cancel">Cancel</string>
+</resources>

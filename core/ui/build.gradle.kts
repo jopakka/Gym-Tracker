@@ -4,5 +4,6 @@ plugins {
 }
 
 dependencies {
+    implementation(projects.assets)
     api(projects.core.designsystem)
 }

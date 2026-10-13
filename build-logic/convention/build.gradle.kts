@@ -45,5 +45,13 @@ gradlePlugin {
             id = libs.plugins.gymtracker.android.koin.get().pluginId
             implementationClass = "AndroidKoinConventionPlugin"
         }
+        register("kotlinSerialization") {
+            id = libs.plugins.gymtracker.kotlin.serialization.get().pluginId
+            implementationClass = "KotlinxSerializationConventionPlugin"
+        }
+        register("androidFeature") {
+            id = libs.plugins.gymtracker.android.feature.get().pluginId
+            implementationClass = "AndroidFeatureConventionPlugin"
+        }
     }
 }
